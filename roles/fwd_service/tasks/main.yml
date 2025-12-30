@@ -1,0 +1,9 @@
+---
+# tasks file for fwd_service
+- name: Enable a service in firewalld
+  firewalld:
+    service: http
+    state: enabled
+    permanent: true
+  become: yes
+  notify: reload firewall

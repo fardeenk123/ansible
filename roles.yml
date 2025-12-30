@@ -1,0 +1,8 @@
+---
+- name: roles
+  hosts: all
+  become: yes
+  roles:
+    - httpd_setup
+    # - fwd_service  # commented out
+
